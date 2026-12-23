@@ -18,7 +18,4 @@ Painel do nível dos reservatórios do rio Paranaíba, com dados abertos do ONS 
 **[SmartCheckout](https://github.com/nicolas9alves/smartcheckout)** · Python, Flask, SQLite, ESP32 (C++)
 Caixa de autoatendimento por RFID, meu TCC. Depois da entrega, revisei a segurança: de 36 testes escritos, 16 falharam na versão original. Corrigi todos e contei no README o que encontrei.
 
-**[Farejador](https://github.com/nicolas9alves/farejador)** · Python
-Acha CPF, celular e cartão em um repositório, inclusive no histórico, antes que ele fique público.
-
 **Outros:** [Caderneta](https://github.com/nicolas9alves/caderneta), finanças pessoais · [checa-site](https://github.com/nicolas9alves/checa-site), verificação de sites em um comando · [Céu Aberto](https://github.com/nicolas9alves/ceu-aberto-site), site educativo sobre aviação
